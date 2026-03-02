@@ -34,4 +34,17 @@ Try it out at: https://gallery.fitbit.com/details/b607ac0b-fa26-45a9-9bf7-d20ac5
 - Color picker instead of preset colors? Fitbit SDK doesn't support this easily though. I'd have to allow users to type in a hexi color code, or create a custom UI on the watch to choose colors. :c
 
 
+## Setup and Building:
+- Open a terminal in the repo directory
+- Run `npx fitbit` to open the cli. 
+- Run `build` to build the `build/app.fba` file.
+- Run `install` to install the built `build/app.fba` file to the connected devices (Simulator / Watch & Phone)
+    - Alternatively run `bi` to build then install the app quickly.
+- Create a new clockface, and upload the `build/app.fba` file to the [FitBit Gallery Manager](https://gam.fitbit.com/)
+- Generate a Private link access key
+- Visit the supplied URL on your phone with the FitBit App
+- Install the clockface
+- ???
+- Profit?!
+
 ### I'd be happy to port/redesign this for other smartwatches, as long as I can test it myself without the hardware. Just let me know!
