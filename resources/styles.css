@@ -1,0 +1,120 @@
+.background {
+  fill: #000000;
+  stroke: #000000;
+}
+
+.time {
+  fill: #FFFFFF;
+  stroke: #FFFFFF;
+
+}
+
+.primary {
+  fill: #FF4500;
+  stroke: #FF4500;
+  stroke-width: 2;
+}
+
+.secondary {
+  fill: #00FFFF;
+  stroke: #00FFFF;
+  stroke-width: 2;
+}
+
+.seconds {
+  fill: #FFD700;
+  stroke: #FFD700;
+  stroke-width: 2;
+}
+
+.heart-icon {
+  fill: #FF4500;
+  stroke: #FF4500;
+  stroke-width: 2;
+}
+
+.heart-rate {
+  fill: #FFFFFF;
+  stroke: #FFFFFF;
+  stroke-width: 2;
+}
+
+.bg-dark {
+  fill: #331111;
+}
+
+.bg-stats {
+  fill: #220505;
+}
+
+.border-secondary {
+  stroke: #FF4500;
+  stroke-width: 2;
+}
+
+.border-secondary-thin {
+  stroke: #FF4500;
+  stroke-width: 1;
+}
+
+.border-primary {
+  fill: #00FFFF;
+  stroke-width: 2;
+}
+
+.stat-icon-outline {
+  fill: #FF4500;
+  stroke-width: 2;
+}
+
+.font-bold {
+  font-family: System-Bold;
+}
+
+.font-regular {
+  font-family: System-Regular;
+}
+
+.font-light {
+  font-family: System-Light;
+}
+
+.font-huge {
+  font-size: 28;
+}
+
+.font-large {
+  font-size: 24;
+}
+
+.font-medium {
+  font-size: 18;
+}
+
+.font-small {
+  font-size: 15;
+}
+
+.font-micro {
+  font-size: 8;
+}
+
+.text-center {
+  text-anchor: middle;
+}
+
+.text-left {
+  text-anchor: start;
+}
+
+.text-right {
+  text-anchor: end;
+}
+
+.hide {
+  display: none;
+}
+
+.show {
+  display: inline;
+}
